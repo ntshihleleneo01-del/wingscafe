@@ -1,0 +1,37 @@
+{
+  "products": [
+    {
+      "id": 1001,
+      "name": "Mokopu oa Kofi",
+      "description": "Kofi e khasiloeng",
+      "category": "Kofi",
+      "price": 8.5,
+      "quantity": 20
+    },
+    {
+      "id": 1002,
+      "name": "Bara la Choroko",
+      "description": "Pastry ea hoseng",
+      "category": "Biscuit",
+      "price": 3,
+      "quantity": 51
+    },
+    {
+      "name": "motoho",
+      "description": "drink",
+      "category": "drink",
+      "price": 0,
+      "quantity": 0,
+      "id": 1757915353437
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1757915378141,
+      "productId": 1002,
+      "change": 1,
+      "type": "add",
+      "date": "2025-09-15T05:49:38.141Z"
+    }
+  ]
+}
